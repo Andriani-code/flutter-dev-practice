@@ -1,0 +1,33 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Objets générés
+.metadata
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+.gradle/
+local.properties
+*.keystore
+*.jks
+
+# iOS/macOS
+Pods/
+DerivedData/
+.lsconnect
+*.swp
+*.lock
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Secrets
+.env*
